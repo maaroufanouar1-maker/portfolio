@@ -84,8 +84,15 @@ nav .right a span{
    
 }
 
+.hero-section .text .links{
+    margin-top: 20px;
+}
+
+.hero-section .text .links a{
+    display: inline-block;
 
 
+}
 @media  (max-width: 768px){
     nav{
         padding: 0 20px
